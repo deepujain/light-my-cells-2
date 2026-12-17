@@ -1,0 +1,3539 @@
+{
+ "train": [
+  {
+   "study": "01",
+   "field": "0",
+   "part": "source",
+   "fold": -1,
+   "key": "01-0-bf",
+   "mode": "bf",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "2e94da06b929fc24b9db6359cbe99e3934973168c05fabbdfdd79584482f07c1"
+  },
+  {
+   "study": "01",
+   "field": "1",
+   "part": "source",
+   "fold": -1,
+   "key": "01-1-bf",
+   "mode": "bf",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "358fe9a199f2da9068271e69024501ee7416facbca6050ef84e4b831ea869b50"
+  },
+  {
+   "study": "01",
+   "field": "2",
+   "part": "source",
+   "fold": -1,
+   "key": "01-2-bf",
+   "mode": "bf",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "85ca7a6d939d4e8951a7a7fcf41006b0b4469094b7875436ea771caeee0330a8"
+  },
+  {
+   "study": "01",
+   "field": "3",
+   "part": "source",
+   "fold": -1,
+   "key": "01-3-bf",
+   "mode": "bf",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "b76f141a4158d105ae8568aa350054c43cf2fec5eba543cfaa189ad24ad18d69"
+  },
+  {
+   "study": "01",
+   "field": "4",
+   "part": "source",
+   "fold": -1,
+   "key": "01-4-bf",
+   "mode": "bf",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "b3ca687531b8a0f2a6b02c0e756866f72648c9efd40d203320c3c1c16a49f4de"
+  },
+  {
+   "study": "01",
+   "field": "5",
+   "part": "source",
+   "fold": -1,
+   "key": "01-5-bf",
+   "mode": "bf",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "35ef72cba0a314913777c0527d6d7244b0dbebc8e35e1c5d4d6a30511ef03e99"
+  },
+  {
+   "study": "03",
+   "field": "53",
+   "part": "source",
+   "fold": -1,
+   "key": "03-53-bf",
+   "mode": "bf",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria",
+    "actin"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "56532ca3075f4d0a9f0dcf73c9088cafb28a34bd2ccfa8fa201ac43a7fd66b72"
+  },
+  {
+   "study": "03",
+   "field": "53",
+   "part": "source",
+   "fold": -1,
+   "key": "03-53-bf_far",
+   "mode": "bf",
+   "offset": 19,
+   "targets": [
+    "nucleus",
+    "mitochondria",
+    "actin"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "1c1821a5ba9af8d37dfe8c067de1f190d8d9b3188e92780d8b1c6f27427d4f09"
+  },
+  {
+   "study": "03",
+   "field": "55",
+   "part": "source",
+   "fold": -1,
+   "key": "03-55-bf",
+   "mode": "bf",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria",
+    "actin"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "527b4dd61bb8fdd932fdf9cc52d15fd2ad4b16b9c6340293d49e9e74171a947e"
+  },
+  {
+   "study": "03",
+   "field": "55",
+   "part": "source",
+   "fold": -1,
+   "key": "03-55-bf_far",
+   "mode": "bf",
+   "offset": 15,
+   "targets": [
+    "nucleus",
+    "mitochondria",
+    "actin"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "d8eb9ca4dca99982029026cef6842ace17be0fde0f3be5a71a1ca63c7559b863"
+  },
+  {
+   "study": "03",
+   "field": "56",
+   "part": "source",
+   "fold": -1,
+   "key": "03-56-bf",
+   "mode": "bf",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria",
+    "actin"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "199dbb7aeb587be3f7ed34aeba440b4a6a8fa017133b8f4d89e872ec65dcb129"
+  },
+  {
+   "study": "03",
+   "field": "57",
+   "part": "source",
+   "fold": -1,
+   "key": "03-57-bf",
+   "mode": "bf",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria",
+    "actin"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "02111d2a7dc4581c464a407d9a5d31ed4d312900bb1b01bd9bf3d3b0b4c9d3a4"
+  },
+  {
+   "study": "03",
+   "field": "57",
+   "part": "source",
+   "fold": -1,
+   "key": "03-57-bf_far",
+   "mode": "bf",
+   "offset": 19,
+   "targets": [
+    "nucleus",
+    "mitochondria",
+    "actin"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "00fb4a327faa06589f13863e8d5bcca58f238766a628da4356b4a1a256609b8c"
+  },
+  {
+   "study": "04",
+   "field": "61",
+   "part": "source",
+   "fold": -1,
+   "key": "04-61-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria",
+    "tubulin"
+   ],
+   "shape": [
+    966,
+    1296
+   ],
+   "digest": "566eb20347e66ec0191be768359b1ec0e43b6a88cf1b1e537e35c5e0a0764308"
+  },
+  {
+   "study": "04",
+   "field": "62",
+   "part": "source",
+   "fold": -1,
+   "key": "04-62-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria",
+    "tubulin"
+   ],
+   "shape": [
+    966,
+    1296
+   ],
+   "digest": "88d66ce9f2f77969194245cf057c120ef7f3c67baa9e54f7dba068320ead29ee"
+  },
+  {
+   "study": "04",
+   "field": "63",
+   "part": "source",
+   "fold": -1,
+   "key": "04-63-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria",
+    "tubulin"
+   ],
+   "shape": [
+    966,
+    1296
+   ],
+   "digest": "29a8ca8d26bda414187a10007e1aae17a4c9efaeb1e21b407c5426f0ed7e6b2d"
+  },
+  {
+   "study": "04",
+   "field": "64",
+   "part": "source",
+   "fold": -1,
+   "key": "04-64-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria",
+    "tubulin"
+   ],
+   "shape": [
+    966,
+    1296
+   ],
+   "digest": "20568908a19a81ef5305446486851cf176244232a9cc7a964e38ece99374a053"
+  },
+  {
+   "study": "04",
+   "field": "65",
+   "part": "source",
+   "fold": -1,
+   "key": "04-65-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria",
+    "tubulin"
+   ],
+   "shape": [
+    966,
+    1296
+   ],
+   "digest": "cc10b7207e866fd68a6a985aa9353dbfdb74dfa60ff4b2a86f5cf545f5083766"
+  },
+  {
+   "study": "04",
+   "field": "66",
+   "part": "source",
+   "fold": -1,
+   "key": "04-66-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria",
+    "tubulin"
+   ],
+   "shape": [
+    966,
+    1296
+   ],
+   "digest": "4d368eaf0ad8039f502bb82b414c0a0ec6e6d83bedad864666055e8b04aa7c6a"
+  },
+  {
+   "study": "05",
+   "field": "92",
+   "part": "source",
+   "fold": -1,
+   "key": "05-92-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "actin"
+   ],
+   "shape": [
+    1300,
+    1624
+   ],
+   "digest": "8554d7318e40ef8fef8e89fa9f693ba896e41080bfb1bb0b4b783efaa9d8d802"
+  },
+  {
+   "study": "05",
+   "field": "93",
+   "part": "source",
+   "fold": -1,
+   "key": "05-93-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "actin"
+   ],
+   "shape": [
+    1300,
+    1624
+   ],
+   "digest": "e3c864e965b841c088446085df2951dbdd862c749f0a0fc5800fecac95f34a0b"
+  },
+  {
+   "study": "05",
+   "field": "94",
+   "part": "source",
+   "fold": -1,
+   "key": "05-94-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "actin"
+   ],
+   "shape": [
+    1300,
+    1624
+   ],
+   "digest": "2de2ce374908154b521d500c347d6904d10c9b76d7fd606dfc25579eb67a0ce1"
+  },
+  {
+   "study": "05",
+   "field": "95",
+   "part": "source",
+   "fold": -1,
+   "key": "05-95-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "actin"
+   ],
+   "shape": [
+    1300,
+    1624
+   ],
+   "digest": "f867a64d1326d6909f133229bcafe45c0cd4d33aad30991c698bec0d5c5f3122"
+  },
+  {
+   "study": "05",
+   "field": "96",
+   "part": "source",
+   "fold": -1,
+   "key": "05-96-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "actin"
+   ],
+   "shape": [
+    1300,
+    1624
+   ],
+   "digest": "1a0b79e0478e6b1758ed8e1a80bca4c58a73884af504a8bd3712dc930c02a305"
+  },
+  {
+   "study": "05",
+   "field": "97",
+   "part": "source",
+   "fold": -1,
+   "key": "05-97-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "actin"
+   ],
+   "shape": [
+    1300,
+    1624
+   ],
+   "digest": "6d38f577e0163f62075b22e2a3d60d63568ccee9de28c6069d293919511ef2f6"
+  },
+  {
+   "study": "06",
+   "field": "102",
+   "part": "source",
+   "fold": -1,
+   "key": "06-102-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "actin"
+   ],
+   "shape": [
+    1300,
+    1624
+   ],
+   "digest": "ec78872aadfca86e2af05f62ddc88ac6cc2eb364115a10ab63d5c44143a3b5d1"
+  },
+  {
+   "study": "06",
+   "field": "103",
+   "part": "source",
+   "fold": -1,
+   "key": "06-103-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "actin"
+   ],
+   "shape": [
+    1300,
+    1624
+   ],
+   "digest": "6e42f15138e7db27adda4c972eda0d898c6dc5497c4efa8f7379624065561523"
+  },
+  {
+   "study": "06",
+   "field": "104",
+   "part": "source",
+   "fold": -1,
+   "key": "06-104-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "actin"
+   ],
+   "shape": [
+    1300,
+    1624
+   ],
+   "digest": "4ff80c310e2413737c4997945a6f5d812df3dc5294748550763ac7195225ca36"
+  },
+  {
+   "study": "06",
+   "field": "105",
+   "part": "source",
+   "fold": -1,
+   "key": "06-105-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "actin"
+   ],
+   "shape": [
+    1300,
+    1624
+   ],
+   "digest": "95362903024a3e1e0a0b59ccda8b18d008f4dbe6081d7ba0087ba26bfa282585"
+  },
+  {
+   "study": "06",
+   "field": "106",
+   "part": "source",
+   "fold": -1,
+   "key": "06-106-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "actin"
+   ],
+   "shape": [
+    1300,
+    1624
+   ],
+   "digest": "9ee19965d62eabce2f017101c93c637dc9b39478f4f5765e106b0fea93f623fc"
+  },
+  {
+   "study": "06",
+   "field": "107",
+   "part": "source",
+   "fold": -1,
+   "key": "06-107-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "actin"
+   ],
+   "shape": [
+    1300,
+    1624
+   ],
+   "digest": "73ac1a10632d2c43f4a94875de12ebc420baebbc748a3727a45e973bc20191b7"
+  },
+  {
+   "study": "07",
+   "field": "112",
+   "part": "source",
+   "fold": -1,
+   "key": "07-112-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "tubulin"
+   ],
+   "shape": [
+    1300,
+    1624
+   ],
+   "digest": "c29a12f4f92b039e33e2c8780eab6405cf86bcad5a7b59a11fdc86497c341745"
+  },
+  {
+   "study": "07",
+   "field": "113",
+   "part": "source",
+   "fold": -1,
+   "key": "07-113-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "tubulin"
+   ],
+   "shape": [
+    1300,
+    1624
+   ],
+   "digest": "40284c29724b2235cf5d45338f75d4c5405eb2fe7ebe1d61ff992ed3ad0625d7"
+  },
+  {
+   "study": "07",
+   "field": "114",
+   "part": "source",
+   "fold": -1,
+   "key": "07-114-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "tubulin"
+   ],
+   "shape": [
+    1300,
+    1624
+   ],
+   "digest": "938b7b1c9b901cd559601c3a42bba5b6a6a0778f6e97d12665bfa4a09800b70a"
+  },
+  {
+   "study": "07",
+   "field": "115",
+   "part": "source",
+   "fold": -1,
+   "key": "07-115-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "tubulin"
+   ],
+   "shape": [
+    1300,
+    1624
+   ],
+   "digest": "c41ed255f4dc72bbad2ffee12ab621dd70ad01799c39f788c6b0060ce95547d7"
+  },
+  {
+   "study": "07",
+   "field": "116",
+   "part": "source",
+   "fold": -1,
+   "key": "07-116-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "tubulin"
+   ],
+   "shape": [
+    1300,
+    1624
+   ],
+   "digest": "fd3cacf174e330cd8047e9f308fc497532739324a47532800d0a317175eb8154"
+  },
+  {
+   "study": "07",
+   "field": "117",
+   "part": "source",
+   "fold": -1,
+   "key": "07-117-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "tubulin"
+   ],
+   "shape": [
+    1300,
+    1624
+   ],
+   "digest": "a0fd357b481dbbb84e1fec26950031f0ff4491ee75270bafff21bddafa9d23ca"
+  },
+  {
+   "study": "07",
+   "field": "118",
+   "part": "source",
+   "fold": -1,
+   "key": "07-118-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "tubulin"
+   ],
+   "shape": [
+    1300,
+    1624
+   ],
+   "digest": "290152777fb357e1902279ff7a5e59ed9863aa231d1bfc50db86253f1c257f34"
+  },
+  {
+   "study": "07",
+   "field": "119",
+   "part": "source",
+   "fold": -1,
+   "key": "07-119-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "tubulin"
+   ],
+   "shape": [
+    1300,
+    1624
+   ],
+   "digest": "6498ba28bae15982e982be3a75d1e930337e96003ed8044ea98aadb93eb8b650"
+  },
+  {
+   "study": "08",
+   "field": "122",
+   "part": "dev",
+   "fold": 2,
+   "key": "08-122-bf",
+   "mode": "bf",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    2044,
+    2048
+   ],
+   "digest": "cc842a5c26b63c51a7cd39c7a84ac49be11edb0f83ae4ed700350989a7699801"
+  },
+  {
+   "study": "08",
+   "field": "123",
+   "part": "dev",
+   "fold": 2,
+   "key": "08-123-bf",
+   "mode": "bf",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    2044,
+    2048
+   ],
+   "digest": "ca34abbf6c74e1141be7b6320dcc57d5616ace035ae85f4d5dc614ae08f9770d"
+  },
+  {
+   "study": "08",
+   "field": "124",
+   "part": "dev",
+   "fold": 2,
+   "key": "08-124-bf",
+   "mode": "bf",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    2044,
+    2048
+   ],
+   "digest": "65f2d85d2764cb17fbb9ee2a0536ea6b6d02638954817d4c3a046121e9455e5f"
+  },
+  {
+   "study": "09",
+   "field": "130",
+   "part": "dev",
+   "fold": 0,
+   "key": "09-130-bf",
+   "mode": "bf",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    2044,
+    2048
+   ],
+   "digest": "9efc0372f9b2231e335fc4197b0282414393ff702cf7de501254714cdf5031f0"
+  },
+  {
+   "study": "09",
+   "field": "131",
+   "part": "dev",
+   "fold": 0,
+   "key": "09-131-bf",
+   "mode": "bf",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    2044,
+    2048
+   ],
+   "digest": "043025f9518e5caf21901e53ea528eaaf6103660f6777acecd05e01316366417"
+  },
+  {
+   "study": "09",
+   "field": "132",
+   "part": "dev",
+   "fold": 0,
+   "key": "09-132-bf",
+   "mode": "bf",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    2044,
+    2048
+   ],
+   "digest": "60c2a6fec44b0a249bd96a180aa410a37c0f7db52379ea51d3f937d9c4d0ad93"
+  },
+  {
+   "study": "10",
+   "field": "138",
+   "part": "source",
+   "fold": -1,
+   "key": "10-138-bf",
+   "mode": "bf",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    2044,
+    2048
+   ],
+   "digest": "c4224495e4f914f230280188d4b76e56f0c26d907d868608bee33dbb6621b615"
+  },
+  {
+   "study": "10",
+   "field": "139",
+   "part": "source",
+   "fold": -1,
+   "key": "10-139-bf",
+   "mode": "bf",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    2044,
+    2048
+   ],
+   "digest": "a63989bf56aed53c45f5159b1cd8902bdcedb4eadcee3b3c7078e3718eac4e22"
+  },
+  {
+   "study": "10",
+   "field": "140",
+   "part": "source",
+   "fold": -1,
+   "key": "10-140-bf",
+   "mode": "bf",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    2044,
+    2048
+   ],
+   "digest": "b76ce03a6825f1103b0f4cbdd57697add87208aa5a05460c75003398d6c7eade"
+  },
+  {
+   "study": "10",
+   "field": "141",
+   "part": "source",
+   "fold": -1,
+   "key": "10-141-bf",
+   "mode": "bf",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    2044,
+    2048
+   ],
+   "digest": "34ca7a0af32c7303d6986ef9fd371922adc98eab08efec79664efd786a235155"
+  },
+  {
+   "study": "10",
+   "field": "142",
+   "part": "source",
+   "fold": -1,
+   "key": "10-142-bf",
+   "mode": "bf",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    2044,
+    2048
+   ],
+   "digest": "39c3a7918a1e6357ca9ff3d14a653372b32bb7d53656e855cb36cc783ff0668f"
+  },
+  {
+   "study": "10",
+   "field": "143",
+   "part": "source",
+   "fold": -1,
+   "key": "10-143-bf",
+   "mode": "bf",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    2044,
+    2048
+   ],
+   "digest": "7dc4c3b1fe1f8fe521a6ff2dbbb91ccf39cfca6f29d8bf84ab92734606937e90"
+  },
+  {
+   "study": "12",
+   "field": "150",
+   "part": "source",
+   "fold": -1,
+   "key": "12-150-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    2044,
+    2048
+   ],
+   "digest": "3893818f37def138ffad5ab32475164ecced7e7dbb73c602ca0366f2bdf3c342"
+  },
+  {
+   "study": "12",
+   "field": "151",
+   "part": "source",
+   "fold": -1,
+   "key": "12-151-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    2044,
+    2048
+   ],
+   "digest": "7cc8e9775c967ae5670d041501da64a1c44aa9b3cf6b77144e0eb0a87df200fd"
+  },
+  {
+   "study": "12",
+   "field": "152",
+   "part": "source",
+   "fold": -1,
+   "key": "12-152-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    2044,
+    2048
+   ],
+   "digest": "8c15e010304605b4a4582362d536982d7cbd1f94c60893c0b943a6fbf8d680d0"
+  },
+  {
+   "study": "12",
+   "field": "153",
+   "part": "source",
+   "fold": -1,
+   "key": "12-153-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    2044,
+    2048
+   ],
+   "digest": "786bc2bdbe06d3af23366f861b3e1912120e7133236087df1582fd3985b4b80f"
+  },
+  {
+   "study": "12",
+   "field": "154",
+   "part": "source",
+   "fold": -1,
+   "key": "12-154-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    2044,
+    2048
+   ],
+   "digest": "443aec9240d9855c567a3d471b12175cb363e72a4d9394741c12a62e95a48c6e"
+  },
+  {
+   "study": "12",
+   "field": "155",
+   "part": "source",
+   "fold": -1,
+   "key": "12-155-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    2044,
+    2048
+   ],
+   "digest": "6758f086f6a2f6d8d96022f0ef9c18c35a95c738aae905448f0850c88a08e502"
+  },
+  {
+   "study": "14",
+   "field": "166",
+   "part": "dev",
+   "fold": 4,
+   "key": "14-166-bf",
+   "mode": "bf",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    2044,
+    2048
+   ],
+   "digest": "9559717698d99b7acd3b7f2ae299c6ca3d12b616adec53d8b4d167c108fb2652"
+  },
+  {
+   "study": "14",
+   "field": "167",
+   "part": "dev",
+   "fold": 4,
+   "key": "14-167-bf",
+   "mode": "bf",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    2044,
+    2048
+   ],
+   "digest": "b0b02f2fb82281a902543b57fcdf8600ed183e8686cd57b337ddcae26bdc6a60"
+  },
+  {
+   "study": "14",
+   "field": "168",
+   "part": "dev",
+   "fold": 4,
+   "key": "14-168-bf",
+   "mode": "bf",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    2044,
+    2048
+   ],
+   "digest": "d2558998544affdab3fad5d4d0b4571deaf007f75231cab6aace66996482168c"
+  },
+  {
+   "study": "18",
+   "field": "252",
+   "part": "source",
+   "fold": -1,
+   "key": "18-252-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    1200,
+    1200
+   ],
+   "digest": "9c4173b29e97a9f1762fda5110fe7a20637955232244518792feb28cacbbd628"
+  },
+  {
+   "study": "18",
+   "field": "253",
+   "part": "source",
+   "fold": -1,
+   "key": "18-253-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    1200,
+    1200
+   ],
+   "digest": "f66c48b4593c4280516aa6e04faa6ea24fb927cdc97eba6e225b630968ddcc23"
+  },
+  {
+   "study": "18",
+   "field": "254",
+   "part": "source",
+   "fold": -1,
+   "key": "18-254-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    1200,
+    1200
+   ],
+   "digest": "c2948b1c185a232c2f41579f5da7e318d0fc0ef0e644ecd4cec4d2d57718d023"
+  },
+  {
+   "study": "18",
+   "field": "255",
+   "part": "source",
+   "fold": -1,
+   "key": "18-255-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    1200,
+    1200
+   ],
+   "digest": "e698ef437d71f4fc948849dc2ff567eb335e594ad1d9db0ab1e1014d0c5ffde5"
+  },
+  {
+   "study": "18",
+   "field": "256",
+   "part": "source",
+   "fold": -1,
+   "key": "18-256-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    1200,
+    1200
+   ],
+   "digest": "3ace5afffac71696c02395c06d6afb9ebf3714e73eb2cbf1ad3ca43dfc56f30c"
+  },
+  {
+   "study": "18",
+   "field": "257",
+   "part": "source",
+   "fold": -1,
+   "key": "18-257-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    1200,
+    1200
+   ],
+   "digest": "02edb6bd2d9045f7a66e7d3a47ab4b4b08df6e16f1a1271f0f830d70f1bcf721"
+  },
+  {
+   "study": "18",
+   "field": "258",
+   "part": "source",
+   "fold": -1,
+   "key": "18-258-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    1200,
+    1200
+   ],
+   "digest": "ed9daeb779d6e4385ceef1066c9025e9c936c69734dbcb03942317278575bc93"
+  },
+  {
+   "study": "18",
+   "field": "259",
+   "part": "source",
+   "fold": -1,
+   "key": "18-259-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    1200,
+    1200
+   ],
+   "digest": "8848d8f31024c3eac2d7043ce728295d14b4e1cccd39b4137c45a33c52a8214e"
+  },
+  {
+   "study": "19",
+   "field": "275",
+   "part": "dev",
+   "fold": 1,
+   "key": "19-275-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    1200,
+    1200
+   ],
+   "digest": "e1192076b7ed1dfc0e920e971c1aa2fecfbc20bc4c57f001e9631aa98c465339"
+  },
+  {
+   "study": "19",
+   "field": "276",
+   "part": "dev",
+   "fold": 1,
+   "key": "19-276-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    1200,
+    1200
+   ],
+   "digest": "fc90cfbda732cc3acf71c7164298178a3b2ca28d277c52b4149345ecb7fe6354"
+  },
+  {
+   "study": "19",
+   "field": "277",
+   "part": "dev",
+   "fold": 1,
+   "key": "19-277-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    1200,
+    1200
+   ],
+   "digest": "48b075372c593c5e50eac7b4cabdbc215956b7debb32249243a70345b3fab023"
+  },
+  {
+   "study": "20",
+   "field": "298",
+   "part": "dev",
+   "fold": 3,
+   "key": "20-298-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "tubulin"
+   ],
+   "shape": [
+    1200,
+    1200
+   ],
+   "digest": "1e3d19ce98eec1dca547b8f12e1060796a3a5247bde310e2532919a09c4297e3"
+  },
+  {
+   "study": "20",
+   "field": "300",
+   "part": "dev",
+   "fold": 3,
+   "key": "20-300-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria",
+    "tubulin"
+   ],
+   "shape": [
+    1200,
+    1200
+   ],
+   "digest": "052abab3154e80935cae9501abc5a3dc9e69e397a85d6777c2e2745a0dff4d46"
+  },
+  {
+   "study": "22",
+   "field": "344",
+   "part": "dev",
+   "fold": 3,
+   "key": "22-344-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    1200,
+    1200
+   ],
+   "digest": "82d893a3dd4164a9d13057263e47d0aa7d8d038aa3cdd8bfee5bda9bdc1138ac"
+  },
+  {
+   "study": "22",
+   "field": "345",
+   "part": "dev",
+   "fold": 3,
+   "key": "22-345-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    1200,
+    1200
+   ],
+   "digest": "b8cae81ae178098fb0c51b20de6d708efc892f5430779918114ee12ec646efe3"
+  },
+  {
+   "study": "22",
+   "field": "346",
+   "part": "dev",
+   "fold": 3,
+   "key": "22-346-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    1200,
+    1200
+   ],
+   "digest": "61944990c1de1bf92e8e29c08db736b0722bf5aac2d327044f20edab52f46277"
+  },
+  {
+   "study": "24",
+   "field": "390",
+   "part": "source",
+   "fold": -1,
+   "key": "24-390-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria",
+    "tubulin"
+   ],
+   "shape": [
+    1200,
+    1200
+   ],
+   "digest": "bf00ca4418023ef6cf7dc66fa1a618b0bdd7beef59150f9a5db5cd6dd591e6eb"
+  },
+  {
+   "study": "24",
+   "field": "391",
+   "part": "source",
+   "fold": -1,
+   "key": "24-391-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "tubulin"
+   ],
+   "shape": [
+    1200,
+    1200
+   ],
+   "digest": "560fbe4471ec9cec5da8f0355d950694e7e01556cda6f90980507d8a5842c3a0"
+  },
+  {
+   "study": "24",
+   "field": "392",
+   "part": "source",
+   "fold": -1,
+   "key": "24-392-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "mitochondria"
+   ],
+   "shape": [
+    1200,
+    1200
+   ],
+   "digest": "4fcfac1c5dc8d16d5b92d5303e537ad49af8caab071ab08cd90c9719f2135606"
+  },
+  {
+   "study": "24",
+   "field": "393",
+   "part": "source",
+   "fold": -1,
+   "key": "24-393-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus"
+   ],
+   "shape": [
+    1200,
+    1200
+   ],
+   "digest": "80beac4e118a863cafaae677936ebb0a7b1a003bc3451766a91c3624afa8d755"
+  },
+  {
+   "study": "24",
+   "field": "395",
+   "part": "source",
+   "fold": -1,
+   "key": "24-395-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria",
+    "tubulin"
+   ],
+   "shape": [
+    1200,
+    1200
+   ],
+   "digest": "118dc86bad0f56037f52d582e90d8c6842893895a4689a8b9a8cb8063cb4b0cf"
+  },
+  {
+   "study": "24",
+   "field": "397",
+   "part": "source",
+   "fold": -1,
+   "key": "24-397-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria",
+    "tubulin"
+   ],
+   "shape": [
+    1200,
+    1200
+   ],
+   "digest": "827e075fadbdf1c2ffcc5def60adfde97700deaa81380f73da953503fa67f348"
+  },
+  {
+   "study": "28",
+   "field": "1863",
+   "part": "dev",
+   "fold": 4,
+   "key": "28-1863-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "63f36329ebbf414287401c27b8757299d6f4e79c76d6aca75df6ef3c43f1ac2f"
+  },
+  {
+   "study": "28",
+   "field": "1865",
+   "part": "dev",
+   "fold": 4,
+   "key": "28-1865-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "04a1a44fcb6ea4acfdcfda8bdf072f9fcc7e467c9bb2610489b3f20c37cf10cf"
+  },
+  {
+   "study": "28",
+   "field": "1866",
+   "part": "dev",
+   "fold": 4,
+   "key": "28-1866-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "4484fe16a86dd38d2c8d34fdcfcf148f7967afe2788344136889587cff9437de"
+  },
+  {
+   "study": "39",
+   "field": "2068",
+   "part": "dev",
+   "fold": 1,
+   "key": "39-2068-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "tubulin",
+    "actin"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "164d5d26b5dd9f68a96b3269caf371fbf238064f7428ffe82a6bc67a6a3cf9ce"
+  },
+  {
+   "study": "39",
+   "field": "2069",
+   "part": "dev",
+   "fold": 1,
+   "key": "39-2069-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "tubulin",
+    "actin"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "4e4ebddb27f7c72de5a9980b6ced145930ed3511e6013726aa8f4e9141cfdebe"
+  },
+  {
+   "study": "39",
+   "field": "2070",
+   "part": "dev",
+   "fold": 1,
+   "key": "39-2070-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "tubulin",
+    "actin"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "1d07f133d8c16bc1ce7ee3ad3f2cb0df6312f69cb3593a6f1e30399e262181ec"
+  },
+  {
+   "study": "41",
+   "field": "2088",
+   "part": "source",
+   "fold": -1,
+   "key": "41-2088-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "tubulin",
+    "actin"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "bf10171f3997d6295718ad5207cd59e8241eeb0f3c06ba7904cb0a15735d08e9"
+  },
+  {
+   "study": "41",
+   "field": "2089",
+   "part": "source",
+   "fold": -1,
+   "key": "41-2089-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "tubulin",
+    "actin"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "b9dc3faa05f9ad096176587880d3541113be35c3ed5e05cbc02c86ca5685e7a5"
+  },
+  {
+   "study": "41",
+   "field": "2090",
+   "part": "source",
+   "fold": -1,
+   "key": "41-2090-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "tubulin",
+    "actin"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "09d4d0205f8754df58acf5499e5af6468f19a74fd175598a9add0096a1eab8d8"
+  },
+  {
+   "study": "41",
+   "field": "2091",
+   "part": "source",
+   "fold": -1,
+   "key": "41-2091-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "tubulin",
+    "actin"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "bf77da37369fa1ad9fc60071939ea7a0445566234278da0fa0cdbca757572460"
+  },
+  {
+   "study": "41",
+   "field": "2092",
+   "part": "source",
+   "fold": -1,
+   "key": "41-2092-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "tubulin",
+    "actin"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "cd27058ee1fa249f3a9dcd1df2a5d9300f993262b7d7fdfe5538854c37462d1f"
+  },
+  {
+   "study": "41",
+   "field": "2093",
+   "part": "source",
+   "fold": -1,
+   "key": "41-2093-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "tubulin",
+    "actin"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "57201a2e16f470cb49a2fc4adc663d2550b2ee43de33588f6e3cdf8bfdcd6e43"
+  },
+  {
+   "study": "43",
+   "field": "2116",
+   "part": "dev",
+   "fold": 2,
+   "key": "43-2116-bf",
+   "mode": "bf",
+   "offset": 0,
+   "targets": [
+    "actin"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "937c0b7021c3d00e45e111e1bb285bafcf8dda13430c3f285171f2b9eb9d8258"
+  },
+  {
+   "study": "43",
+   "field": "2117",
+   "part": "dev",
+   "fold": 2,
+   "key": "43-2117-bf",
+   "mode": "bf",
+   "offset": 0,
+   "targets": [
+    "actin"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "ee04cc01bc3433580f6578d12e92a094895d56fd35ef8ea0232209c2193c1371"
+  },
+  {
+   "study": "43",
+   "field": "2118",
+   "part": "dev",
+   "fold": 2,
+   "key": "43-2118-bf",
+   "mode": "bf",
+   "offset": 0,
+   "targets": [
+    "actin"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "7c88c6674d26facd6c048a810dd8deafc0b25d3941702d15d899b110e302914f"
+  },
+  {
+   "study": "56",
+   "field": "2251",
+   "part": "source",
+   "fold": -1,
+   "key": "56-2251-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria",
+    "actin"
+   ],
+   "shape": [
+    1040,
+    1392
+   ],
+   "digest": "336c997a2c739bc2242a86147bf9fcfceb6f01551575e5aa516ff881e7213c0d"
+  },
+  {
+   "study": "56",
+   "field": "2252",
+   "part": "source",
+   "fold": -1,
+   "key": "56-2252-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria",
+    "actin"
+   ],
+   "shape": [
+    1040,
+    1392
+   ],
+   "digest": "e68b267a2e9a1dcbc52d168d532cec67bb4927305456ffa5051593e49f18348e"
+  },
+  {
+   "study": "56",
+   "field": "2253",
+   "part": "source",
+   "fold": -1,
+   "key": "56-2253-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria",
+    "actin"
+   ],
+   "shape": [
+    1040,
+    1392
+   ],
+   "digest": "c2ebead9a21d354f00084258efdd7e8ec3202c024804e818b245a54633995d7b"
+  },
+  {
+   "study": "56",
+   "field": "2254",
+   "part": "source",
+   "fold": -1,
+   "key": "56-2254-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria",
+    "actin"
+   ],
+   "shape": [
+    1040,
+    1392
+   ],
+   "digest": "5f6043ef7b98062eb77dfb6003a9058978f498dd553d585187669ae38c74fb5a"
+  },
+  {
+   "study": "56",
+   "field": "2255",
+   "part": "source",
+   "fold": -1,
+   "key": "56-2255-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria",
+    "actin"
+   ],
+   "shape": [
+    1040,
+    1392
+   ],
+   "digest": "7d14e71e7dc6def5a97206049866bb6afdbef8ff7dad2a1312b4bd3ffbc9f402"
+  },
+  {
+   "study": "56",
+   "field": "2256",
+   "part": "source",
+   "fold": -1,
+   "key": "56-2256-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria",
+    "actin"
+   ],
+   "shape": [
+    1040,
+    1392
+   ],
+   "digest": "2a273fd556a6e798f7a0b48c3048ca53746bd777f613b03437b280bfcc5b9ca0"
+  },
+  {
+   "study": "57",
+   "field": "2262",
+   "part": "dev",
+   "fold": 1,
+   "key": "57-2262-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria",
+    "actin"
+   ],
+   "shape": [
+    1024,
+    1344
+   ],
+   "digest": "1cadf634d691f972d0e005ebdf9bf6faa8e114862d4b5b8d88efea86707e88f6"
+  },
+  {
+   "study": "57",
+   "field": "2263",
+   "part": "dev",
+   "fold": 1,
+   "key": "57-2263-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria",
+    "actin"
+   ],
+   "shape": [
+    1024,
+    1344
+   ],
+   "digest": "67569ce13290dbd9aa38983e94e5a3315dd48df8dc50b1e3d3b0f8b7abd9069a"
+  },
+  {
+   "study": "57",
+   "field": "2264",
+   "part": "dev",
+   "fold": 1,
+   "key": "57-2264-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria",
+    "actin"
+   ],
+   "shape": [
+    1024,
+    1344
+   ],
+   "digest": "c8942cd883febd1baf562758ee52b40c8c7fd9b144082ffd8605d96e94730d1a"
+  },
+  {
+   "study": "57",
+   "field": "2265",
+   "part": "dev",
+   "fold": 1,
+   "key": "57-2265-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria",
+    "actin"
+   ],
+   "shape": [
+    1024,
+    1344
+   ],
+   "digest": "cf359da001f8b04e58ff1806afceb35e9740ad358abbd729c01e03fd71d27be1"
+  },
+  {
+   "study": "57",
+   "field": "2266",
+   "part": "dev",
+   "fold": 1,
+   "key": "57-2266-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria",
+    "actin"
+   ],
+   "shape": [
+    1024,
+    1344
+   ],
+   "digest": "66cc1ef947c0387081d3fed020c24be0110ba14eb7f2ae03bce8888361031639"
+  },
+  {
+   "study": "57",
+   "field": "2267",
+   "part": "dev",
+   "fold": 1,
+   "key": "57-2267-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria",
+    "actin"
+   ],
+   "shape": [
+    1024,
+    1344
+   ],
+   "digest": "c29493b10981e1880176a7952d086b8253cf87a2e8975a793a299edefaccf3fb"
+  },
+  {
+   "study": "60",
+   "field": "2294",
+   "part": "dev",
+   "fold": 4,
+   "key": "60-2294-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "actin"
+   ],
+   "shape": [
+    2044,
+    2048
+   ],
+   "digest": "f92ae6064d8cccd7c0ae558061c8fe33b3c6b621e1a5a6bf97e3ce682470301e"
+  },
+  {
+   "study": "60",
+   "field": "2295",
+   "part": "dev",
+   "fold": 4,
+   "key": "60-2295-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "actin"
+   ],
+   "shape": [
+    2044,
+    2048
+   ],
+   "digest": "c8bb2dea45ae9654ab73f32422abd1ca5790aa7b58276ff4fb9c67c6b0893d9d"
+  },
+  {
+   "study": "60",
+   "field": "2296",
+   "part": "dev",
+   "fold": 4,
+   "key": "60-2296-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "actin"
+   ],
+   "shape": [
+    2044,
+    2048
+   ],
+   "digest": "3f08da5216c56817e65d429b9ae2c40fc5512da848921a6d0fd74e07c61636c1"
+  },
+  {
+   "study": "63",
+   "field": "2339",
+   "part": "source",
+   "fold": -1,
+   "key": "63-2339-bf",
+   "mode": "bf",
+   "offset": 0,
+   "targets": [
+    "tubulin"
+   ],
+   "shape": [
+    2044,
+    2048
+   ],
+   "digest": "b594f1956171dc5d61081741f0867c5624f02ed1597333eac8a94fa7b407e79a"
+  },
+  {
+   "study": "63",
+   "field": "2340",
+   "part": "source",
+   "fold": -1,
+   "key": "63-2340-bf",
+   "mode": "bf",
+   "offset": 0,
+   "targets": [
+    "tubulin"
+   ],
+   "shape": [
+    2044,
+    2048
+   ],
+   "digest": "db00cec5109e9542599bac5a98266aa53d730d9901c0435bb9c8b3148ec4f41f"
+  },
+  {
+   "study": "63",
+   "field": "2341",
+   "part": "source",
+   "fold": -1,
+   "key": "63-2341-bf",
+   "mode": "bf",
+   "offset": 0,
+   "targets": [
+    "tubulin"
+   ],
+   "shape": [
+    2044,
+    2048
+   ],
+   "digest": "55951e3fc5e6741aebaa7af9787bf21fac9a9ad0f93145d9c79780a6ca40bedc"
+  },
+  {
+   "study": "63",
+   "field": "2342",
+   "part": "source",
+   "fold": -1,
+   "key": "63-2342-bf",
+   "mode": "bf",
+   "offset": 0,
+   "targets": [
+    "tubulin"
+   ],
+   "shape": [
+    2044,
+    2048
+   ],
+   "digest": "8f6bb83d7b938ba6beb5c7906a88f1c453b05b8a04531979d67de62ff1d43346"
+  },
+  {
+   "study": "63",
+   "field": "2343",
+   "part": "source",
+   "fold": -1,
+   "key": "63-2343-bf",
+   "mode": "bf",
+   "offset": 0,
+   "targets": [
+    "tubulin"
+   ],
+   "shape": [
+    2044,
+    2048
+   ],
+   "digest": "5e462e5ef3b3f4c9ecc2aa1429c6abbd210dfb8480ea59fbdcb9295e477967ad"
+  },
+  {
+   "study": "63",
+   "field": "2344",
+   "part": "source",
+   "fold": -1,
+   "key": "63-2344-bf",
+   "mode": "bf",
+   "offset": 0,
+   "targets": [
+    "tubulin"
+   ],
+   "shape": [
+    2044,
+    2048
+   ],
+   "digest": "ba31c52d85f8af507a154dc0bdf8609d00db95033ce6af0431e1ac9cc115a7a6"
+  },
+  {
+   "study": "64",
+   "field": "2352",
+   "part": "dev",
+   "fold": 3,
+   "key": "64-2352-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "tubulin"
+   ],
+   "shape": [
+    2044,
+    2048
+   ],
+   "digest": "b121109b5937047301b4de173b6c0654d206d89189d9b3c5481269e632f8f42a"
+  },
+  {
+   "study": "64",
+   "field": "2353",
+   "part": "dev",
+   "fold": 3,
+   "key": "64-2353-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "tubulin"
+   ],
+   "shape": [
+    2044,
+    2048
+   ],
+   "digest": "9b7ac311c408300de806d122d101a7e6dc3f5a2f16397a050e0f8460cb49c379"
+  },
+  {
+   "study": "64",
+   "field": "2354",
+   "part": "dev",
+   "fold": 3,
+   "key": "64-2354-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "tubulin"
+   ],
+   "shape": [
+    2044,
+    2048
+   ],
+   "digest": "f5706ff70ece507b9f228a0e86b5c7235c7a988295a0e2efbb18a3f66af60da9"
+  },
+  {
+   "study": "65",
+   "field": "2367",
+   "part": "source",
+   "fold": -1,
+   "key": "65-2367-bf",
+   "mode": "bf",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "actin"
+   ],
+   "shape": [
+    2044,
+    2048
+   ],
+   "digest": "91920d71d840c87cecbdc359b95e6b8fc1f25be9fd379b17ea416854e6af4c4c"
+  },
+  {
+   "study": "65",
+   "field": "2368",
+   "part": "source",
+   "fold": -1,
+   "key": "65-2368-bf",
+   "mode": "bf",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "actin"
+   ],
+   "shape": [
+    2044,
+    2048
+   ],
+   "digest": "cdee0f3743d2b55ae5eb9b14e2a475fbe353dca3e95bdad1a1979434d9f1da82"
+  },
+  {
+   "study": "65",
+   "field": "2369",
+   "part": "source",
+   "fold": -1,
+   "key": "65-2369-bf",
+   "mode": "bf",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "actin"
+   ],
+   "shape": [
+    2044,
+    2048
+   ],
+   "digest": "f59fcf8154b16ca6f7dbc1040b316b05ef8285b6924e9f3fb49c4620250ff9b2"
+  },
+  {
+   "study": "65",
+   "field": "2370",
+   "part": "source",
+   "fold": -1,
+   "key": "65-2370-bf",
+   "mode": "bf",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "actin"
+   ],
+   "shape": [
+    2044,
+    2048
+   ],
+   "digest": "0939a645ef5b403a01f33f9beac628d55212c6a542e357e4c2bd41d5b0055a93"
+  },
+  {
+   "study": "65",
+   "field": "2371",
+   "part": "source",
+   "fold": -1,
+   "key": "65-2371-bf",
+   "mode": "bf",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "actin"
+   ],
+   "shape": [
+    2044,
+    2048
+   ],
+   "digest": "2a771da9edf0d92d954e608180de06154205ed60dc3e5147f8e20a3df8f8c9ce"
+  },
+  {
+   "study": "65",
+   "field": "2372",
+   "part": "source",
+   "fold": -1,
+   "key": "65-2372-bf",
+   "mode": "bf",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "actin"
+   ],
+   "shape": [
+    2044,
+    2048
+   ],
+   "digest": "c50e93027e6c3725acbe5124f97286640806ccf5e11c5519c3a8bdbd77f4cf7b"
+  },
+  {
+   "study": "74",
+   "field": "2474",
+   "part": "dev",
+   "fold": 0,
+   "key": "74-2474-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "actin"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "3fb441220f781adfdc6351204639858b2ea11f6138b84852ddff3f453a4458ad"
+  },
+  {
+   "study": "74",
+   "field": "2474",
+   "part": "dev",
+   "fold": 0,
+   "key": "74-2474-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "actin"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "a98ed94e2fa3836cd7e7dc559c65fe184c6b1ef87b8d7609b08d91b9faa1407d"
+  },
+  {
+   "study": "74",
+   "field": "2474",
+   "part": "dev",
+   "fold": 0,
+   "key": "74-2474-dic_far",
+   "mode": "dic",
+   "offset": 9,
+   "targets": [
+    "nucleus",
+    "actin"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "1dcc525623b997ac13669048980cf2499bd70a0e6aaab43f773e21f4992a62cf"
+  },
+  {
+   "study": "74",
+   "field": "2474",
+   "part": "dev",
+   "fold": 0,
+   "key": "74-2474-pc_far",
+   "mode": "pc",
+   "offset": 10,
+   "targets": [
+    "nucleus",
+    "actin"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "1ee527507e523cd58ef59a4ec579b099b5a7e29cbd1ab7104db3736ba72c0499"
+  },
+  {
+   "study": "76",
+   "field": "2670",
+   "part": "dev",
+   "fold": 1,
+   "key": "76-2670-bf",
+   "mode": "bf",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria",
+    "actin"
+   ],
+   "shape": [
+    1196,
+    1196
+   ],
+   "digest": "846c61db74280b0c2fc193722de1570c8d2fd72f78d5b3c02c180bbf59c89a97"
+  },
+  {
+   "study": "76",
+   "field": "2670",
+   "part": "dev",
+   "fold": 1,
+   "key": "76-2670-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria",
+    "actin"
+   ],
+   "shape": [
+    1196,
+    1196
+   ],
+   "digest": "f27c790e30cfa11a0d2c5ea59ead10389c513f6a9ff76a405c4afb7e318faa86"
+  },
+  {
+   "study": "76",
+   "field": "2670",
+   "part": "dev",
+   "fold": 1,
+   "key": "76-2670-bf_far",
+   "mode": "bf",
+   "offset": 18,
+   "targets": [
+    "nucleus",
+    "mitochondria",
+    "actin"
+   ],
+   "shape": [
+    1196,
+    1196
+   ],
+   "digest": "f9296292c3b2f0fa28a74d4bae70dc3d0d4c7c6109d54d01ce5259f696c6e987"
+  },
+  {
+   "study": "76",
+   "field": "2670",
+   "part": "dev",
+   "fold": 1,
+   "key": "76-2670-pc_far",
+   "mode": "pc",
+   "offset": 17,
+   "targets": [
+    "nucleus",
+    "mitochondria",
+    "actin"
+   ],
+   "shape": [
+    1196,
+    1196
+   ],
+   "digest": "edc00b17beb9ea2cc420396d9e46a0b56527645367cde1c4c83084572b3ed9ff"
+  },
+  {
+   "study": "76",
+   "field": "2671",
+   "part": "dev",
+   "fold": 1,
+   "key": "76-2671-bf",
+   "mode": "bf",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria",
+    "actin"
+   ],
+   "shape": [
+    1196,
+    1196
+   ],
+   "digest": "ac88cb2c6d44fad62b483f59675c12bd29a2458a8800311dd4b6c74a45c447e7"
+  },
+  {
+   "study": "76",
+   "field": "2671",
+   "part": "dev",
+   "fold": 1,
+   "key": "76-2671-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria",
+    "actin"
+   ],
+   "shape": [
+    1196,
+    1196
+   ],
+   "digest": "eb19f5ab45856a4dda001b745069ab0208be9f402ec00596a704c6adaaccf039"
+  },
+  {
+   "study": "76",
+   "field": "2671",
+   "part": "dev",
+   "fold": 1,
+   "key": "76-2671-bf_far",
+   "mode": "bf",
+   "offset": 19,
+   "targets": [
+    "nucleus",
+    "mitochondria",
+    "actin"
+   ],
+   "shape": [
+    1196,
+    1196
+   ],
+   "digest": "8834f9a89710fe97450b957f10301130e7abbfb015ae7ad28a83f9d901089be0"
+  },
+  {
+   "study": "76",
+   "field": "2671",
+   "part": "dev",
+   "fold": 1,
+   "key": "76-2671-pc_far",
+   "mode": "pc",
+   "offset": 14,
+   "targets": [
+    "nucleus",
+    "mitochondria",
+    "actin"
+   ],
+   "shape": [
+    1196,
+    1196
+   ],
+   "digest": "40932caf711f059cb5ff966e281d4767a2d9e4928b994bcd58aeda40b8f1de54"
+  },
+  {
+   "study": "79",
+   "field": "2686",
+   "part": "dev",
+   "fold": 3,
+   "key": "79-2686-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "actin"
+   ],
+   "shape": [
+    1600,
+    1600
+   ],
+   "digest": "63bc0d7d18c8e5225a32551aff47d5232e01e44d3cfaa7760a2adf29a41278f7"
+  },
+  {
+   "study": "79",
+   "field": "2686",
+   "part": "dev",
+   "fold": 3,
+   "key": "79-2686-pc_far",
+   "mode": "pc",
+   "offset": 11,
+   "targets": [
+    "nucleus",
+    "actin"
+   ],
+   "shape": [
+    1600,
+    1600
+   ],
+   "digest": "e07f67770077cf2bffeb09b35a7246b5a61a77b4746daeb443c15ea043a3efd5"
+  },
+  {
+   "study": "79",
+   "field": "2687",
+   "part": "dev",
+   "fold": 3,
+   "key": "79-2687-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "actin"
+   ],
+   "shape": [
+    1600,
+    1600
+   ],
+   "digest": "3013e94c073171781ee2fabca8e59735ad29bd01b2bfb7326f4cfd28ffeb6d30"
+  },
+  {
+   "study": "79",
+   "field": "2687",
+   "part": "dev",
+   "fold": 3,
+   "key": "79-2687-pc_far",
+   "mode": "pc",
+   "offset": 15,
+   "targets": [
+    "nucleus",
+    "actin"
+   ],
+   "shape": [
+    1600,
+    1600
+   ],
+   "digest": "2c5aca58f058101046dd951102253ad14954055f901ae961522bc658b5a1f103"
+  },
+  {
+   "study": "79",
+   "field": "2688",
+   "part": "dev",
+   "fold": 3,
+   "key": "79-2688-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "actin"
+   ],
+   "shape": [
+    1600,
+    1600
+   ],
+   "digest": "bee9fc7e45617e76aa3bb852e8efce89a65786692eb11cbc62339cffec3fe185"
+  },
+  {
+   "study": "79",
+   "field": "2688",
+   "part": "dev",
+   "fold": 3,
+   "key": "79-2688-pc_far",
+   "mode": "pc",
+   "offset": 18,
+   "targets": [
+    "nucleus",
+    "actin"
+   ],
+   "shape": [
+    1600,
+    1600
+   ],
+   "digest": "4fa3ffc168c40d2ebfdb28976977c1d76988b764d276c8e1ad64e1b4bcefff18"
+  },
+  {
+   "study": "81",
+   "field": "2692",
+   "part": "dev",
+   "fold": 4,
+   "key": "81-2692-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "actin"
+   ],
+   "shape": [
+    1600,
+    1600
+   ],
+   "digest": "f3deaa2f8d5e1d2c5b5bcfe3b75613303b9181571782b986ced4c07039d5b68c"
+  },
+  {
+   "study": "81",
+   "field": "2692",
+   "part": "dev",
+   "fold": 4,
+   "key": "81-2692-pc_far",
+   "mode": "pc",
+   "offset": 5,
+   "targets": [
+    "nucleus",
+    "actin"
+   ],
+   "shape": [
+    1600,
+    1600
+   ],
+   "digest": "c8ae0729dc2b076b727a3a6a6e9cce44dfc4ede538ecd73c6f0b15d24b13aecd"
+  },
+  {
+   "study": "81",
+   "field": "2693",
+   "part": "dev",
+   "fold": 4,
+   "key": "81-2693-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "actin"
+   ],
+   "shape": [
+    1600,
+    1600
+   ],
+   "digest": "e9ba1e351b8f8e685a909c698f8ff2f2903c69f703d42fa631ab1ce7e250defa"
+  },
+  {
+   "study": "81",
+   "field": "2693",
+   "part": "dev",
+   "fold": 4,
+   "key": "81-2693-pc_far",
+   "mode": "pc",
+   "offset": 5,
+   "targets": [
+    "nucleus",
+    "actin"
+   ],
+   "shape": [
+    1600,
+    1600
+   ],
+   "digest": "55db6e3161c7b7915a44331d103f4421e0318f32ba462447e456715c9cf99e90"
+  },
+  {
+   "study": "81",
+   "field": "2694",
+   "part": "dev",
+   "fold": 4,
+   "key": "81-2694-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "actin"
+   ],
+   "shape": [
+    1600,
+    1600
+   ],
+   "digest": "26b5fcb689b0e07c10724643ec4fe3ebbb687be5429b2dcdc7e0d23f8e29fc7b"
+  },
+  {
+   "study": "81",
+   "field": "2694",
+   "part": "dev",
+   "fold": 4,
+   "key": "81-2694-pc_far",
+   "mode": "pc",
+   "offset": 17,
+   "targets": [
+    "nucleus",
+    "actin"
+   ],
+   "shape": [
+    1600,
+    1600
+   ],
+   "digest": "c205e160c86ce459fbecd61b7a338dca9a3ae92ab85c286d75d34312e81812a0"
+  },
+  {
+   "study": "84",
+   "field": "2710",
+   "part": "dev",
+   "fold": 2,
+   "key": "84-2710-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "154b2fd2a512fd864dfeaa9e8116bdcc8f505b3953559c87a3efd15da397c953"
+  },
+  {
+   "study": "84",
+   "field": "2710",
+   "part": "dev",
+   "fold": 2,
+   "key": "84-2710-dic_far",
+   "mode": "dic",
+   "offset": 2,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "7344a20a0c7056df197fa84ed57e9949945059dfb2ce6e82d9b7bb3a98807cbe"
+  },
+  {
+   "study": "84",
+   "field": "2711",
+   "part": "dev",
+   "fold": 2,
+   "key": "84-2711-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "b3bd7afc4f1a4e20c3f48ed3f51c0315d87f1cbe5c1d3799d8590b9d6b40c15e"
+  },
+  {
+   "study": "84",
+   "field": "2711",
+   "part": "dev",
+   "fold": 2,
+   "key": "84-2711-dic_far",
+   "mode": "dic",
+   "offset": 2,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "4143e2575a52c11f1096632b1a2e2f829fa9cc907088ea440ff2ea51d903abd5"
+  },
+  {
+   "study": "84",
+   "field": "2712",
+   "part": "dev",
+   "fold": 2,
+   "key": "84-2712-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "74975ea79013bb3c96c579aec664cada65e7ca02da84bf8eac4ce880ba76c7d4"
+  },
+  {
+   "study": "84",
+   "field": "2712",
+   "part": "dev",
+   "fold": 2,
+   "key": "84-2712-dic_far",
+   "mode": "dic",
+   "offset": 2,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "da6568f46e2bdee72d8ddbcb2c19875e237f1614c75ac403b7dcf8f8628038af"
+  },
+  {
+   "study": "86",
+   "field": "2733",
+   "part": "dev",
+   "fold": 4,
+   "key": "86-2733-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "tubulin"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "5d6fa27781fcf1896b8f1e7c0c354a647adc711a29a69a25f5813ab6e1aa790c"
+  },
+  {
+   "study": "86",
+   "field": "2733",
+   "part": "dev",
+   "fold": 4,
+   "key": "86-2733-dic_far",
+   "mode": "dic",
+   "offset": 2,
+   "targets": [
+    "nucleus",
+    "tubulin"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "2956df418e8af40cb9910294a1ebac3eaafe68fd084f5c17d68ec22190b6a96c"
+  },
+  {
+   "study": "86",
+   "field": "2734",
+   "part": "dev",
+   "fold": 4,
+   "key": "86-2734-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "tubulin"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "3ab9a732dfaf7b5b57625c220de372e8650ad986a00b942b78067286c6ecde29"
+  },
+  {
+   "study": "86",
+   "field": "2734",
+   "part": "dev",
+   "fold": 4,
+   "key": "86-2734-dic_far",
+   "mode": "dic",
+   "offset": 3,
+   "targets": [
+    "nucleus",
+    "tubulin"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "69784737ef87c9f973b5f2a0ebed7c66c3f47f9961f5aef88479ef17ba0b580c"
+  },
+  {
+   "study": "86",
+   "field": "2735",
+   "part": "dev",
+   "fold": 4,
+   "key": "86-2735-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "tubulin"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "e8cb7cec964b015021bda1835af542621ae83eee48927c27d14f5d4e766cb4fc"
+  },
+  {
+   "study": "86",
+   "field": "2735",
+   "part": "dev",
+   "fold": 4,
+   "key": "86-2735-dic_far",
+   "mode": "dic",
+   "offset": 2,
+   "targets": [
+    "nucleus",
+    "tubulin"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "f05d21240ed88ccb7960aa04739cfdefb9302a5c122f5fed5d02bae762650619"
+  }
+ ],
+ "val": [
+  {
+   "study": "02",
+   "field": "43",
+   "part": "dev",
+   "fold": 0,
+   "key": "02-43-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    1024,
+    1024
+   ],
+   "digest": "8a731e177e12c3f7f1e97a54c90126e58c7821191ed6ea107772b38ba61b0baf"
+  },
+  {
+   "study": "15",
+   "field": "174",
+   "part": "dev",
+   "fold": 2,
+   "key": "15-174-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    2044,
+    2048
+   ],
+   "digest": "51e8fe7c4dd6495921afe551603ed4ab28de9558095f055ec32321322b5479b8"
+  },
+  {
+   "study": "21",
+   "field": "321",
+   "part": "dev",
+   "fold": 2,
+   "key": "21-321-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "tubulin"
+   ],
+   "shape": [
+    1200,
+    1200
+   ],
+   "digest": "dfb7c09879a15f02b1eaffd1c54e2091a44877914d3800e914cae6f879348705"
+  },
+  {
+   "study": "36",
+   "field": "2032",
+   "part": "dev",
+   "fold": 0,
+   "key": "36-2032-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "tubulin",
+    "actin"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "3b89d65dc8672645f227034f8a8d4bb1272ac82c3c36758ec30a157f88d3a9c1"
+  },
+  {
+   "study": "45",
+   "field": "2137",
+   "part": "dev",
+   "fold": 3,
+   "key": "45-2137-bf",
+   "mode": "bf",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "actin"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "2662f0956f1c10c13c32c10b7c78a445e09797659c0d4f8379eae5802b3e9b5a"
+  },
+  {
+   "study": "51",
+   "field": "2207",
+   "part": "dev",
+   "fold": 0,
+   "key": "51-2207-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria",
+    "tubulin"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "400478ba87fbf543cc4856625fa890fda20c2b9268ae1dbab66fafa148179955"
+  },
+  {
+   "study": "58",
+   "field": "2273",
+   "part": "dev",
+   "fold": 4,
+   "key": "58-2273-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria",
+    "actin"
+   ],
+   "shape": [
+    1024,
+    1344
+   ],
+   "digest": "4b7ee8d357d620bb8ca07071e312541c528339590943cb23b60c7a1a91082fbc"
+  },
+  {
+   "study": "62",
+   "field": "2325",
+   "part": "dev",
+   "fold": 1,
+   "key": "62-2325-bf",
+   "mode": "bf",
+   "offset": 0,
+   "targets": [
+    "tubulin"
+   ],
+   "shape": [
+    2044,
+    2048
+   ],
+   "digest": "368f3d50c2dbc644a0bcf7c2279d9bf551429b6d79be31ec822cc37e9ad000d8"
+  },
+  {
+   "study": "72",
+   "field": "2450",
+   "part": "dev",
+   "fold": 4,
+   "key": "72-2450-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "tubulin",
+    "actin"
+   ],
+   "shape": [
+    2044,
+    2048
+   ],
+   "digest": "7e6318e1dd2e187fb598db02e3c42a62f44cfa850261cb6b60d1e57068544ea6"
+  }
+ ],
+ "unseen": [
+  {
+   "study": "75",
+   "field": "2572",
+   "part": "unseen",
+   "fold": -1,
+   "key": "75-2572-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "actin"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "fb8a14d89677b8435b7a7b576a78a87696161a89fd257f0b6e39c96451c3827f"
+  },
+  {
+   "study": "75",
+   "field": "2572",
+   "part": "unseen",
+   "fold": -1,
+   "key": "75-2572-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "actin"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "0bb5c0a57542195e9349714c26fd5e5654d56d10f5d8c2546e8ea90d9f28a5f7"
+  },
+  {
+   "study": "75",
+   "field": "2572",
+   "part": "unseen",
+   "fold": -1,
+   "key": "75-2572-dic_far",
+   "mode": "dic",
+   "offset": 8,
+   "targets": [
+    "nucleus",
+    "actin"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "5e72d3c558ddb8dc205363dc5de9fe442c7cd128f4519ca5787d090c0c7397c4"
+  },
+  {
+   "study": "75",
+   "field": "2572",
+   "part": "unseen",
+   "fold": -1,
+   "key": "75-2572-pc_far",
+   "mode": "pc",
+   "offset": 8,
+   "targets": [
+    "nucleus",
+    "actin"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "3f612a29561990f557fcc3a5ff308c348d4cbd8a5278f76488e5d75574a30e80"
+  },
+  {
+   "study": "77",
+   "field": "2678",
+   "part": "unseen",
+   "fold": -1,
+   "key": "77-2678-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria",
+    "actin"
+   ],
+   "shape": [
+    1583,
+    1600
+   ],
+   "digest": "2e1fcae062dbb31ca26ae65ead5d68798f0f07e30e217d04da2a18ce322f1a01"
+  },
+  {
+   "study": "77",
+   "field": "2678",
+   "part": "unseen",
+   "fold": -1,
+   "key": "77-2678-pc_far",
+   "mode": "pc",
+   "offset": 10,
+   "targets": [
+    "nucleus",
+    "mitochondria",
+    "actin"
+   ],
+   "shape": [
+    1583,
+    1600
+   ],
+   "digest": "d8542b9b21d95a20bad6f688e9187bd59e644a515b5090adf81fa203afc9e72e"
+  },
+  {
+   "study": "78",
+   "field": "2682",
+   "part": "unseen",
+   "fold": -1,
+   "key": "78-2682-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "mitochondria",
+    "tubulin"
+   ],
+   "shape": [
+    1583,
+    1600
+   ],
+   "digest": "0dd6678da90149fc3d718c6871f65583897776d3c3b68f0563e3844d0ee42704"
+  },
+  {
+   "study": "78",
+   "field": "2682",
+   "part": "unseen",
+   "fold": -1,
+   "key": "78-2682-pc_far",
+   "mode": "pc",
+   "offset": 11,
+   "targets": [
+    "mitochondria",
+    "tubulin"
+   ],
+   "shape": [
+    1583,
+    1600
+   ],
+   "digest": "dd3856215472a004a42837f4fc54153e7d1e4fddd33325a0eb30f3af46d1b5aa"
+  },
+  {
+   "study": "80",
+   "field": "2689",
+   "part": "unseen",
+   "fold": -1,
+   "key": "80-2689-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "tubulin",
+    "actin"
+   ],
+   "shape": [
+    1600,
+    1600
+   ],
+   "digest": "6f92f2396475a4134ae2d7b06ca60806f9b22fa0d87c3c77bd8a55f0d349ced2"
+  },
+  {
+   "study": "80",
+   "field": "2689",
+   "part": "unseen",
+   "fold": -1,
+   "key": "80-2689-pc_far",
+   "mode": "pc",
+   "offset": 7,
+   "targets": [
+    "nucleus",
+    "tubulin",
+    "actin"
+   ],
+   "shape": [
+    1600,
+    1600
+   ],
+   "digest": "4d383819bbadef9f4907233cd3872d8e372675f99b260c95bbf2c8eb7574fc89"
+  },
+  {
+   "study": "82",
+   "field": "2697",
+   "part": "unseen",
+   "fold": -1,
+   "key": "82-2697-bf",
+   "mode": "bf",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "tubulin",
+    "actin"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "9ddbd4becbb19c1c12c9bfc851d26144d67ed8e20c6f6b103f0fbad353f93d8b"
+  },
+  {
+   "study": "82",
+   "field": "2697",
+   "part": "unseen",
+   "fold": -1,
+   "key": "82-2697-bf_far",
+   "mode": "bf",
+   "offset": 15,
+   "targets": [
+    "nucleus",
+    "tubulin",
+    "actin"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "48146cab3d0b4aff956ac84b9d5068714332ef00506c338d1fc2544f821cffeb"
+  },
+  {
+   "study": "83",
+   "field": "2707",
+   "part": "unseen",
+   "fold": -1,
+   "key": "83-2707-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "tubulin",
+    "actin"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "7740f55d7279e3b69bfa2060fe99c137a75ebf1b4e780d01c63eaee86b7f41a5"
+  },
+  {
+   "study": "83",
+   "field": "2707",
+   "part": "unseen",
+   "fold": -1,
+   "key": "83-2707-dic_far",
+   "mode": "dic",
+   "offset": 9,
+   "targets": [
+    "nucleus",
+    "tubulin",
+    "actin"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "74f814780c39bfa30c0ec87641a05083a54cedd15f29b9e8a163939cb979c423"
+  },
+  {
+   "study": "85",
+   "field": "2720",
+   "part": "unseen",
+   "fold": -1,
+   "key": "85-2720-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "163ed7351e69a319a524736552b0e5ad3a2974f7c641e99eaeb7528819fe3cef"
+  },
+  {
+   "study": "85",
+   "field": "2720",
+   "part": "unseen",
+   "fold": -1,
+   "key": "85-2720-dic_far",
+   "mode": "dic",
+   "offset": 10,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "1d8e1ed2b58eff53db9a6efa1f8c98291016c94620a34dbea87dff55a40c6acd"
+  },
+  {
+   "study": "87",
+   "field": "2738",
+   "part": "unseen",
+   "fold": -1,
+   "key": "87-2738-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "tubulin"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "34432509c8b4f8f1f56ee47d044432edbb705b6a3bae32923d0e7d1e5130aa7d"
+  },
+  {
+   "study": "87",
+   "field": "2738",
+   "part": "unseen",
+   "fold": -1,
+   "key": "87-2738-dic_far",
+   "mode": "dic",
+   "offset": 17,
+   "targets": [
+    "nucleus",
+    "tubulin"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "73ce3f95a56bd5c7c9a8db2d4a22f02c4fd51eb25a89710e629b91f5e4b703ed"
+  }
+ ],
+ "familiar": [
+  {
+   "study": "76",
+   "field": "2672",
+   "part": "familiar",
+   "fold": -1,
+   "key": "76-2672-bf",
+   "mode": "bf",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria",
+    "actin"
+   ],
+   "shape": [
+    1196,
+    1196
+   ],
+   "digest": "b4be7c59354c4dbb61a15f8d2c778f35f5ec6528d59acd4e0b7f47f67f2ce26b"
+  },
+  {
+   "study": "76",
+   "field": "2672",
+   "part": "familiar",
+   "fold": -1,
+   "key": "76-2672-pc",
+   "mode": "pc",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria",
+    "actin"
+   ],
+   "shape": [
+    1196,
+    1196
+   ],
+   "digest": "27abf8b4832327d1cc97672d2dff2a5342e6de8bed8b0cf18eed778663140e9a"
+  },
+  {
+   "study": "84",
+   "field": "2713",
+   "part": "familiar",
+   "fold": -1,
+   "key": "84-2713-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "mitochondria"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "24a1866150f4f94b51fb60f5585b55a49ed634c7e7f649291595141ac68531f4"
+  },
+  {
+   "study": "86",
+   "field": "2736",
+   "part": "familiar",
+   "fold": -1,
+   "key": "86-2736-dic",
+   "mode": "dic",
+   "offset": 0,
+   "targets": [
+    "nucleus",
+    "tubulin"
+   ],
+   "shape": [
+    2048,
+    2048
+   ],
+   "digest": "a1d3a6cd15060d54fd0d868cb669e3eec22a32dcddd3b729e525098e828b4d38"
+  }
+ ]
+}

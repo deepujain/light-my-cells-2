@@ -1,0 +1,132 @@
+[
+ {
+  "study": "77",
+  "field": "2679",
+  "part": "unseen",
+  "fold": -1,
+  "key": "77-2679-pc_far",
+  "mode": "pc",
+  "offset": 10,
+  "targets": [
+   "nucleus",
+   "mitochondria",
+   "actin"
+  ],
+  "shape": [
+   1583,
+   1600
+  ],
+  "digest": "882fc57d980360990efbd3697cf1c26c78e8fe549a2068646ed38aa4c4bf97ff"
+ },
+ {
+  "study": "78",
+  "field": "2683",
+  "part": "unseen",
+  "fold": -1,
+  "key": "78-2683-pc_far",
+  "mode": "pc",
+  "offset": 12,
+  "targets": [
+   "mitochondria",
+   "tubulin"
+  ],
+  "shape": [
+   1583,
+   1600
+  ],
+  "digest": "c5e5ecc8208301a62c31a78953bd14fcbccad1622716fd5307ae76db705afe22"
+ },
+ {
+  "study": "80",
+  "field": "2690",
+  "part": "unseen",
+  "fold": -1,
+  "key": "80-2690-pc_far",
+  "mode": "pc",
+  "offset": 12,
+  "targets": [
+   "nucleus",
+   "tubulin",
+   "actin"
+  ],
+  "shape": [
+   1600,
+   1600
+  ],
+  "digest": "6bf23c32b6d96e138346133147967e2debf14b06a973540cf3b14b4766bbac72"
+ },
+ {
+  "study": "82",
+  "field": "2698",
+  "part": "unseen",
+  "fold": -1,
+  "key": "82-2698-bf_far",
+  "mode": "bf",
+  "offset": 14,
+  "targets": [
+   "nucleus",
+   "tubulin",
+   "actin"
+  ],
+  "shape": [
+   2048,
+   2048
+  ],
+  "digest": "7803f599a5a1265662beba71325572acb7e640ff4118de16c1700377c33d18b2"
+ },
+ {
+  "study": "83",
+  "field": "2708",
+  "part": "unseen",
+  "fold": -1,
+  "key": "83-2708-dic_far",
+  "mode": "dic",
+  "offset": 13,
+  "targets": [
+   "nucleus",
+   "tubulin",
+   "actin"
+  ],
+  "shape": [
+   2048,
+   2048
+  ],
+  "digest": "56614ec1ef3e2a4518cdfc295a198f82cb43c75cd4039b1cc66b78e492aa5ac4"
+ },
+ {
+  "study": "85",
+  "field": "2721",
+  "part": "unseen",
+  "fold": -1,
+  "key": "85-2721-dic_far",
+  "mode": "dic",
+  "offset": 11,
+  "targets": [
+   "nucleus",
+   "mitochondria"
+  ],
+  "shape": [
+   2048,
+   2048
+  ],
+  "digest": "db69d1c0b0153642c8b35fa1e03e8841e7682e97b1d836ee84eb503620290ce5"
+ },
+ {
+  "study": "87",
+  "field": "2739",
+  "part": "unseen",
+  "fold": -1,
+  "key": "87-2739-dic_far",
+  "mode": "dic",
+  "offset": 15,
+  "targets": [
+   "nucleus",
+   "tubulin"
+  ],
+  "shape": [
+   2048,
+   2048
+  ],
+  "digest": "898035d0be2b5b50aaf67be383385d863a6217a5b7049ff92485b06ce4e4268e"
+ }
+]

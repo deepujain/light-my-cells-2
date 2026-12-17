@@ -1,0 +1,46 @@
+"""Validate the local candidate, its frozen comparison and offline evidence."""
+from pathlib import Path
+import argparse
+import hashlib
+import json
+from confirm import summarize,check
+
+
+def checksum(path):
+    with path.open('rb') as f:
+        return hashlib.file_digest(f,'sha256').hexdigest()
+
+
+def verify(archive,offline):
+    def read(file):
+        return json.loads(Path(file).read_text())
+    plan=read('runs/confirmation-plan.json')
+    frozen=read('runs/confirmation/frozen.json')
+    predictions=read('runs/confirmation/predictions.json')
+    check(frozen['plan_sha256']==checksum(Path('runs/confirmation-plan.json')),'Plan changed')
+    summary=summarize(plan,frozen,predictions)
+    check(summary==read('runs/confirmation/summary.json') and summary['passes_numeric_rule'],
+          'Performance comparison is inconsistent or fails the selection rule')
+    bundle=read('bundle.json')
+    checkpoint=Path(bundle['checkpoint'])
+    check(checksum(checkpoint)==frozen['models']['averaged-average'],'Wrong checkpoint')
+    check(bundle['tiling']==plan['baseline']['tiling'],'Unexpected tiling or powers')
+    check(bundle['max_abs_export_error']<1e-4,'ONNX export error too high')
+    suite=read(offline)
+    check(suite['archive_sha256']==checksum(archive),'Archive digest mismatch')
+    check(suite['graph_sha256']==checksum(Path('model.onnx'))==bundle['sha256'],'Graph digest mismatch')
+    check(suite['network'] is False and suite['platform']=='linux/amd64','Wrong test environment')
+    check(len(suite['cases'])==3 and {r['modality'] for r in suite['cases']}=={'bf','pc','dic'},
+          'Missing test case')
+    for case in suite['cases']:
+        check(set(case['max_abs_error'])==set(bundle['channels']),'Missing channel')
+        check(all(0<=v<.0002 for v in case['max_abs_error'].values()),'Unexpected host discrepancy')
+    print('Verified local release',suite['archive_sha256'],suite['mean_wall_s'],'s mean wall time')
+
+
+if __name__=='__main__':
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument('--archive',type=Path,default=Path('../Light-My-Cells-LOCAL-CANDIDATE.tar'))
+    p.add_argument('--offline',type=Path,default=Path('runs/offline-suite.json'))
+    args=p.parse_args()
+    verify(args.archive,args.offline)

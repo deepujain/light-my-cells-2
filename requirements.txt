@@ -1,0 +1,2 @@
+-r outputs/light-my-cells-starter/requirements.txt
+scipy>=1.12,<2

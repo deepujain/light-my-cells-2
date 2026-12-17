@@ -1,0 +1,32 @@
+{
+  "channels": [
+    "nucleus",
+    "mitochondria",
+    "tubulin",
+    "actin"
+  ],
+  "tiling": {
+    "tile": 864,
+    "halo": 128,
+    "batch": 1,
+    "flip": true,
+    "powers": [
+      1.5,
+      1.65,
+      1.0,
+      1.6
+    ],
+    "adaptive": true
+  },
+  "sha256": "8b57f2399dbe30f1d85c51bbad9b4aa6fa9049b28e296f140ae77bbe46c574f2",
+  "checkpoint": "runs/averaged/average.pt",
+  "blend": null,
+  "interface": "Light My Cells 2 Best Focus",
+  "directories": {
+    "nucleus": "images/nucleus-fluorescence-ome-tiff",
+    "mitochondria": "images/mitochondria-fluorescence-ome-tiff",
+    "tubulin": "images/tubulin-fluorescence-ome-tiff",
+    "actin": "images/actin-fluorescence-ome-tiff"
+  },
+  "max_abs_export_error": 4.3958425521850586e-07
+}

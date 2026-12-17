@@ -1,0 +1,86 @@
+{
+  "channels": [
+    "nucleus",
+    "mitochondria",
+    "tubulin",
+    "actin"
+  ],
+  "directories": {
+    "nucleus": "images/nucleus-fluorescence-ome-tiff",
+    "mitochondria": "images/mitochondria-fluorescence-ome-tiff",
+    "tubulin": "images/tubulin-fluorescence-ome-tiff",
+    "actin": "images/actin-fluorescence-ome-tiff"
+  },
+  "interface": "Light My Cells 2 Best Focus",
+  "tiling": {
+    "tile": 1024,
+    "halo": 128,
+    "batch": 1,
+    "adaptive": true,
+    "flip": true,
+    "powers": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "checkpoint": "model.h5",
+  "models": [
+    "attflat",
+    "v3",
+    "v4",
+    "whole"
+  ],
+  "mix": [
+    {
+      "weights": {
+        "whole": 0.25,
+        "attflat": 0.75
+      },
+      "power": 1.2,
+      "quality": 0.8743430469136919
+    },
+    {
+      "weights": {
+        "attflat": 1.0
+      },
+      "power": 1.2,
+      "quality": 0.6614485452996111
+    },
+    {
+      "weights": {
+        "v4": 0.5,
+        "whole": 0.5
+      },
+      "power": 1.0,
+      "quality": 0.8829299705030276
+    },
+    {
+      "weights": {
+        "v4": 0.25,
+        "v3": 0.75
+      },
+      "power": 0.8,
+      "quality": 0.5746259687087326
+    }
+  ],
+  "graphs": {
+    "attflat": "53ee5d3168c181962c9dcb992da8e9e4a50eb279aa0dc78226a503c5fd0cf0a4",
+    "v3": "39971936c9e8963834d0c787a1bf5a422aecde2cbe289e4e2669789d96438296",
+    "v4": "98e4a3ec269ca0d150fe75f618f1c1dd96706ea805a8d7898b9db8161e9d8c49",
+    "whole": "00982ce300f95742cfc54e7a569862030c338ab02101ae1d48e7af9fc140a1c6"
+  },
+  "weights": {
+    "attflat": "87f8a0810d9da72a3b99a2a4a4d8e9ad9b78749438d0c6a95f72fa4b4f87a6fc",
+    "v3": "83bce5123e6c5abc8911829fbcd9c7a7b42eb3fb68096571e9426d784f3568ec",
+    "v4": "090706429163a72c587b2173458afbb6c8622d0e1549375b60ebd5a44eb370c5",
+    "whole": "e7220b631a08ef9c4484de5db19a9390b65ebf5056e6154d06e42e98aa3244b1"
+  },
+  "max_error": {
+    "attflat": 6.556510925292969e-07,
+    "v3": 1.1324882507324219e-06,
+    "v4": 1.043081283569336e-06,
+    "whole": 1.3113021850585938e-06
+  }
+}

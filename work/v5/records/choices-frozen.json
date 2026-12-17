@@ -1,0 +1,45 @@
+[
+  {
+    "models": [
+      "attflat",
+      "v3",
+      "v4",
+      "whole"
+    ],
+    "channels": [
+      {
+        "weights": {
+          "whole": 0.25,
+          "attflat": 0.75
+        },
+        "power": 1.2,
+        "quality": 0.8743430469136919
+      },
+      {
+        "weights": {
+          "attflat": 1.0
+        },
+        "power": 1.2,
+        "quality": 0.6614485452996111
+      },
+      {
+        "weights": {
+          "v4": 0.5,
+          "whole": 0.5
+        },
+        "power": 1.0,
+        "quality": 0.8829299705030276
+      },
+      {
+        "weights": {
+          "v4": 0.25,
+          "v3": 0.75
+        },
+        "power": 0.8,
+        "quality": 0.5746259687087326
+      }
+    ],
+    "benefit": 0.7567192742492883,
+    "penalized": 0.6907192742492883
+  }
+]

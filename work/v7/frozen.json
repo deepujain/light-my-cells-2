@@ -1,0 +1,28 @@
+{
+ "branch": "paired",
+ "settings": [
+  [
+   0.0,
+   1.0
+  ],
+  [
+   0.0,
+   1.0
+  ],
+  [
+   0.5,
+   1.25
+  ],
+  [
+   0.5,
+   1.25
+  ]
+ ],
+ "channels": [
+  "nucleus",
+  "mitochondria",
+  "tubulin",
+  "actin"
+ ],
+ "sha256": "18893e28a00c050d938d995605894cfba7971f977bdea49a11022c30a91f7f7c"
+}

@@ -1,0 +1,15 @@
+Metric,Better,V5 value,V5 rank,V7 value,V7 rank,Rank gain
+nucleus.SSIM,Higher,0.6026,25.0,0.6026,25.0,0.0
+nucleus.MAE,Lower,7128.9098,34.0,7128.9098,34.0,0.0
+nucleus.PCC,Higher,0.4852,43.0,0.4852,43.0,0.0
+nucleus.E_dist,Lower,23469701.4668,35.0,23469701.4668,35.0,0.0
+nucleus.C_dist,Lower,0.3784,41.0,0.3784,41.0,0.0
+mitochondria.MAE,Lower,10102.3275,45.0,9520.6819,35.0,10.0
+mitochondria.PCC,Higher,0.2907,39.0,0.2840,41.0,-2.0
+mitochondria.SSIM,Higher,0.4578,34.0,0.4688,30.0,4.0
+mitochondria.E_dist,Lower,26558892.3292,50.0,25573950.6607,32.0,18.0
+mitochondria.C_dist,Lower,0.3906,42.0,0.3946,45.0,-3.0
+actin.PCC,Higher,0.6154,53.0,0.6718,28.0,25.0
+actin.SSIM,Higher,0.4953,49.0,0.5398,42.0,7.0
+tubulin.PCC,Higher,0.1961,27.0,0.1875,34.0,-7.0
+tubulin.SSIM,Higher,0.3305,8.0,0.3233,10.0,-2.0
