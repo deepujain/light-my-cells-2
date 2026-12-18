@@ -1,31 +1,51 @@
 # Light My Cells 2 • Virtual fluorescence staining
 
-Can a single transmitted-light microscope image reveal where four fluorescent labels would light up? My Best Focus entry predicts the nucleus, mitochondria, actin and tubulin, including when the input is out of focus. Researchers normally use dyes and fluorescence illumination to see these structures. Comparing predictions with measured images helps identify when computational staining could reduce that exposure and where it still misses important detail.
+Can a single transmitted-light microscope image reveal where four fluorescent labels would light up? My Best Focus entry predicts fluorescence for the nucleus, mitochondria, actin and tubulin, even when the input is out of focus.
 
 [Challenge](https://lightmycells2.grand-challenge.org/) · [V7 evaluation](https://lightmycells2.grand-challenge.org/evaluation/d2f3152d-de06-43f1-8d69-3f32a543e9cf/) · [Live mock leaderboard](https://lightmycells2.grand-challenge.org/evaluation/mock-phase/leaderboard/) · [V7 model](work/v7/model7.py) · [CPU inference](work/v7/release/runtime.py)
 
+[![Seeing inside living cells without labels, by Deepak Jain. The V7 poster compares a phase-contrast image, predicted actin and measured fluorescence.](docs/figures/v7-poster.png)](docs/figures/v7-poster.pdf)
+
+[Open the research poster (PDF)](docs/figures/v7-poster.pdf) · The actin example comes from a locally held-out field in Study 77. The panels use separate brightness scales to show spatial detail.
+
 ## Official Best Focus mock results
 
-On December 17, 2026 at 15:42 Pacific, V7 ranked **28th of 77 submissions**. The leaderboard averages the positions earned across 14 metrics. A lower mean position is better. These are mock results and the standings can change.
+V7 ranked **28th of 77 submissions** in the December 17, 2026 snapshot at 16:32 Pacific. The leaderboard ranks each submission on 14 metrics, then averages those ranks. A lower mean position is better. The live standings can change.
 
-| Entry | Rank | Mean position |
-|---|---:|---:|
-| [V7](https://lightmycells2.grand-challenge.org/evaluation/d2f3152d-de06-43f1-8d69-3f32a543e9cf/) | 28 | 33.9 |
-| [V5](https://lightmycells2.grand-challenge.org/evaluation/b7483941-c08f-48c3-a2b6-b99c8ea7ada5/) | 33 | 37.5 |
-| [V4](https://lightmycells2.grand-challenge.org/evaluation/6f940634-7f66-4dcb-bd41-7a17fa86a000/) | 46 | 44.9 |
-| [V3](https://lightmycells2.grand-challenge.org/evaluation/3112db55-184d-4d61-9338-7c21de66a4ba/) | 53 | 51.5 |
+[![Grand Challenge leaderboard filtered to deepujain, showing four submissions ranked 28th, 33rd, 46th and 53rd](docs/leaderboard/summary.png)](https://lightmycells2.grand-challenge.org/evaluation/mock-phase/leaderboard/)
 
-V7 gained 25 positions on actin correlation and 18 on mitochondrial Euclidean distance relative to V5. Tubulin correlation lost seven positions. [Compare the 14 official metrics](outputs/Best-Focus-V7-Official.csv). V6 was evaluated locally only.
+| Entry | Rank | Mean position | Full screenshot |
+|---|---:|---:|---|
+| [V7](https://lightmycells2.grand-challenge.org/evaluation/d2f3152d-de06-43f1-8d69-3f32a543e9cf/) | 28 | 33.9 | [Page 3](docs/leaderboard/page-3.png) |
+| [V5](https://lightmycells2.grand-challenge.org/evaluation/b7483941-c08f-48c3-a2b6-b99c8ea7ada5/) | 33 | 37.5 | [Page 4](docs/leaderboard/page-4.png) |
+| [V4](https://lightmycells2.grand-challenge.org/evaluation/6f940634-7f66-4dcb-bd41-7a17fa86a000/) | 46 | 44.9 | [Page 5](docs/leaderboard/page-5.png) |
+| [V3](https://lightmycells2.grand-challenge.org/evaluation/3112db55-184d-4d61-9338-7c21de66a4ba/) | 53 | 51.5 | [Page 6](docs/leaderboard/page-6.png) |
 
-## What changed
+### What moved V7 up five places?
 
-The V7 model learns to recognize focus and microscope type while predicting four fluorescence channels. One training run used a sharper image of the same cells as extra supervision. A second run learned directly from the fluorescence labels. Inference always uses one input plane. The selected model blends the new actin and tubulin outputs with V6 and keeps the V6 nucleus and mitochondria predictions.
+Actin correlation rose from **0.6154 to 0.6718**, moving from 53rd to 28th on that metric. V7 also gained 18 places on mitochondrial Euclidean distance. Tubulin correlation fell seven places. All five nucleus ranks stayed the same. V6 was evaluated locally only.
+
+[![V5 and V7 ranks on the nine metrics that changed, with the largest gains in actin correlation and mitochondrial Euclidean distance](docs/figures/v7-ranks.png)](docs/figures/v7-ranks.pdf)
+
+[Vector figure (PDF)](docs/figures/v7-ranks.pdf) · [All 14 official metrics (CSV)](outputs/Best-Focus-V7-Official.csv)
+
+## Training and validation
+
+Two runs started with the same weights and training inputs. Both learned from measured fluorescence. In the second run, a teacher model also saw a sharper view of the same cells and guided predictions from blurry inputs. At inference, V7 uses one image.
+
+[![Training and validation losses and Pearson correlations for nucleus, mitochondria, actin and tubulin across 400 optimizer steps](docs/figures/v7-learning.png)](docs/figures/v7-learning.pdf)
+
+[Vector figure (PDF)](docs/figures/v7-learning.pdf) · [Recorded steps (CSV)](outputs/V7-Learning.csv) · [Matplotlib source](work/v7/readme_plots.py)
+
+**Training loss fell, but validation loss rose.** Both runs began at 0.8276 validation loss. At step 400, the teacher run reached 0.8488 and the direct run reached 0.8503. Panel A tracks the image prediction loss averaged between recordings. Panels B–F use two validation crops per study across nine studies.
+
+### From crops to full images
+
+The submitted model combines the teacher-guided run with V6 for actin and tubulin. It keeps V6 predictions for the nucleus and mitochondria. The training curves describe the individual runs, while the leaderboard evaluates the combined model on full images.
 
 The local comparison covered 18 planes from eight studies held out of training. Actin and tubulin correlation improved, while actin structural similarity declined. These local measurements use different images from the official mock. The small sample limits how far the findings generalize.
 
-![Local V5, V6 and V7 comparison on eight held-out studies](outputs/V7-Results.png)
-
-[Training curves](outputs/V7-Training.png) · [Per-study comparison](outputs/V7-Comparison.csv) · [Seven additional defocused fields](outputs/V7-Replication.csv) · [Sensitivity to study selection](outputs/V7-Sensitivity.csv)
+[Full-image comparison](outputs/V7-Results.png) · [Per-study results](outputs/V7-Comparison.csv) · [Seven additional defocused fields](outputs/V7-Replication.csv) · [Sensitivity to study selection](outputs/V7-Sensitivity.csv)
 
 ## Try the code
 
@@ -39,10 +59,11 @@ python -m pip install -r requirements.txt
 (cd outputs/light-my-cells-starter && python -m unittest test_local)
 ```
 
-Regenerate the local comparison figures and sensitivity table from the recorded measurements without downloading microscopy images.
+Regenerate the training and rank plots, local comparison figures and sensitivity table from the recorded measurements without downloading microscopy images.
 
 ```sh
 cd work/v7
+python readme_plots.py
 python charts.py
 python sensitivity.py
 ```
@@ -72,4 +93,6 @@ The tested container produced 16 importable OME-TIFFs across four offline cases.
 
 Deepak Jain · [GitHub](https://github.com/deepujain)
 
-Training data and evaluation are provided by the [Light My Cells 2 organizers and France BioImaging](https://lightmycells2.grand-challenge.org/database/). See the [challenge policies](https://lightmycells2.grand-challenge.org/rules-and-policies/) for data use and attribution. The historical V5 benchmark includes a separate comparison with [GenCellPaint](https://github.com/trangle1302/lmc_GenCellPaint) and its [published weights](https://zenodo.org/records/23503019). Those reference weights are excluded from the submitted ensemble.
+Training data and evaluation are provided by the [Light My Cells 2 organizers and France BioImaging](https://lightmycells2.grand-challenge.org/database/). The poster uses false color and display scaling on images from Study 57, field 2267 and Study 77, field 2678. See the [challenge data terms (CC BY)](https://lightmycells2.grand-challenge.org/rules-and-policies/) and Kauffmann et al., [*2D Multimodal Image Collection for Fluorescence Prediction from Transmitted Light Microscopy*](https://doi.org/10.1038/s41597-026-07004-w).
+
+The historical V5 benchmark includes a separate comparison with [GenCellPaint](https://github.com/trangle1302/lmc_GenCellPaint) and its [published weights](https://zenodo.org/records/23503019). Those reference weights are excluded from the submitted ensemble.
